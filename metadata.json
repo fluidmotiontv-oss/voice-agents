@@ -1,0 +1,6 @@
+{
+  "name": "KAIRO — Custom AI Voice Agents for New Zealand Businesses",
+  "description": "Custom AI voice agents designed for real New Zealand businesses — built once, deployed into your infrastructure, and owned forever.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
